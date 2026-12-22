@@ -1,0 +1,8 @@
+﻿  main.cpp
+  Generating code
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 20 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  nigctl usermode.vcxproj -> C:\Users\dark\Desktop\new driver use ts\x64\Release\nigctl usermode.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

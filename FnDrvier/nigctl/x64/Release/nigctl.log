@@ -1,0 +1,207 @@
+﻿  Building 'nigctl' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  main.cpp
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(75,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(91,4): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(99,4): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(114,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(138,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(155,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(175,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(191,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(208,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(224,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(261,3): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(269,3): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(277,3): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(288,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(300,2): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(318,4): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(330,4): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(355,6): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(347,3): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(376,4): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(397,4): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\structs\structs.hpp(661,10): warning C4201: nonstandard extension used: nameless struct/union
+  (compiling source file 'main.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime.h(61,26): warning C4083: expected ')'; found identifier '_VCRUNTIME_DISABLED_WARNINGS'
+  (compiling source file 'main.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime.h(111,9): warning C4005: '_CRT_STRINGIZE': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\km\crt\crtdefs.h(85,9):
+      see previous definition of '_CRT_STRINGIZE'
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime.h(114,9): warning C4005: '_CRT_WIDE': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\km\crt\crtdefs.h(88,9):
+      see previous definition of '_CRT_WIDE'
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime.h(155,9): warning C4005: '__CRTDECL': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\km\crt\crtdefs.h(640,9):
+      see previous definition of '__CRTDECL'
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\stdint.h(16,26): warning C4083: expected ')'; found identifier '_VCRUNTIME_DISABLED_WARNINGS'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(453,37): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(453,39): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(455,37): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(455,39): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(527,28): warning C4189: 'BIG_JUNK3': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(526,28): warning C4189: 'BIG_JUNK2': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(603,69): warning C4244: '=': conversion from 'int' to 'volatile unsigned char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\helpers\utilites\utilites.hpp(604,65): warning C4244: '=': conversion from 'int' to 'volatile unsigned char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(147,57): warning C4244: '=': conversion from 'int' to 'volatile unsigned char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(148,53): warning C4244: '=': conversion from 'int' to 'volatile unsigned char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(168,24): warning C4242: 'initializing': conversion from 'BOOL' to 'BOOLEAN', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(207,31): warning C4189: 'old': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(638,9): warning C4189: 'driverBase': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(639,10): warning C4189: 'driverSize': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(12,30): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(12,32): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(14,30): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(14,32): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(71,22): warning C4189: 'BIG_JUNK3': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(70,22): warning C4189: 'BIG_JUNK2': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(103,31): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(103,33): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(105,31): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(105,33): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(230,35): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(372,22): warning C4189: 'BIG_JUNK3': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(371,22): warning C4189: 'BIG_JUNK2': local variable is initialized but not referenced
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(498,31): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(498,33): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(500,31): warning C4305: 'initializing': truncation from '__int64' to 'volatile int'
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(500,33): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\major\major.hpp(102,32): warning C4244: '=': conversion from 'uint64_t' to 'NTSTATUS', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\creation\creation.hpp(17,57): warning C4244: '=': conversion from 'int' to 'volatile unsigned char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\creation\creation.hpp(18,53): warning C4244: '=': conversion from 'int' to 'volatile unsigned char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\creation\creation.hpp(10,63): warning C4100: 'reg_pth': unreferenced parameter
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(459,14): warning C4505: 'clean::IsKernelAddress': unreferenced function with internal linkage has been removed
+  (compiling source file 'main.cpp')
+  
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\clean\clean.hpp(88,1): warning C4702: unreachable code
+C:\Users\dark\Desktop\new driver use ts\nigctl\core\functions\functions.hpp(548,1): warning C4715: 'get_cr3': not all control paths return a value
+  nigctl.vcxproj -> C:\Users\dark\Desktop\new driver use ts\x64\Release\nigctl.sys
+  Driver is 'Universal'.
+  Inf2Cat task was skipped as there were no inf files to process
+  
+  DrvCat task was skipped as there was no catalog file to process
+  
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
