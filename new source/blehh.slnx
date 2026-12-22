@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Fortnite Private/Fortnite Private.vcxproj" Id="e9582f46-d92e-47b2-a7d0-72ed35a8d8b1" />
+</Solution>
