@@ -13,9 +13,12 @@ jobs:
       - name: MSBuild in PATH
         uses: microsoft/setup-msbuild@v2
 
-      # The windows-2025 image ships VS 2026 + the WDK VS extension.
-      # If MSBuild reports a missing SDK/WDK version, retarget the vcxproj
-      # (WindowsTargetPlatformVersion / TargetVersion) to the kit in the log.
+      - name: Restore WDK/SDK NuGet
+        shell: pwsh
+        run: nuget restore packages.config -PackagesDirectory packages
+
+      # WDK/SDK come from NuGet via Directory.Build.props (same pattern as
+      # microsoft/Windows-driver-samples), not from the runner image.
       - name: Build driver (Release x64)
         shell: pwsh
         run: |
